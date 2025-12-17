@@ -1,0 +1,168 @@
+owned,name,character,color,type,event,sf,standard
+Yes,Shadow,The Master,Blue,Attacker,No,Yes,No
+Yes,Cid Kagenou,NPC Technique,Green,Tank,No,No,Yes
+Yes,Cid Kagenou,Hidden Powerhouse,Blue,Support,No,No,Yes
+Yes,Cid Kagenou,Eminence in Shadow,Blue,Attacker,No,No,Yes
+No,Shadow,Shadow Of The Night,Blue,Attacker,No,Yes,No
+No,Shadow,Shadow Of The Beginning,Red,Tank,No,Yes,No
+Yes,Cid Kagenou,Another NPC Day,Yellow,Attacker,No,No,Yes
+Yes,Cid Kagenou,Mundane Man,Green,Attacker,No,No,Yes
+Yes,Cid Kagenou,John Smith,Yellow,Tank,No,No,Yes
+No,Shadow,Awakening Hour,Green,Attacker,No,Yes,No
+Yes,Alpha,First Member,Yellow,Attacker,No,Yes,No
+Yes,Alpha,First Of The Seven,Blue,Tank,No,No,Yes
+Yes,Alpha,Garden Genesis,Green,Attacker,No,No,Yes
+Yes,Alpha,Shadow Encounter,Red,Tank,No,No,Yes
+Yes,Alpha,Spring Dance Sword,Green,Attacker,Yes,No,No
+Yes,Alpha,Honor Student,Blue,Attacker,Yes,No,No
+Yes,Alpha,Thankful Heart,Green,Support,Yes,No,No
+Yes,Alpha,Shadow In The Sun,Green,Attacker,No,No,Yes
+No,Alpha,The Perfect Gift,Yellow,Tank,Yes,No,No
+No,Alpha,First White Shadow,Yellow,Attacker,No,Yes,No
+Yes,Alpha,Lost In Summer,Blue,Attacker,Yes,No,No
+No,Alpha,Eternal Valkyre,Yellow,Attacker,Yes,No,No
+No,Aplha,Feverish Fortune,Green,Support,Yes,No,No
+No,Beta,Secound Member,Red,Attacker,No,Yes,No
+Yes,Beta,Best-Selling Author,Yellow,Support,No,No,Yes
+Yes,Beta,Romantic Artist,Yellow,Tank,Yes,No,No
+Yes,Beta,Shadow Observer,Yellow,Attacker,No,No,Yes
+Yes,Beta,Bright World,Blue,Support,No,No,Yes
+Yes,Beta,Loveley Stories,Green,Attacker,No,No,Yes
+No,Beta,Clever Bunny,Yellow,Attacker,Yes,No,No
+No,Beta,Silent Night With You,Blue,Support,Yes,No,No
+No,Beta,Ocean Temptation,Red,Attacker,Yes,No,No
+Yes,Beta,Untouched Beauty,Yellow,Attacker,No,Yes,No
+No,Beta,Demonic Secound,Green,Attacker,No,Yes,No
+No,Gamma,Third Member,Blue,Attacker,No,Yes,No
+Yes,Gamma,Training Hard!,Yellow,Support,No,No,Yes
+Yes,Gamma,Blessed,Red,Attacker,No,No,Yes
+Yes,Gamma,Developing Products,Green,Attacker,No,No,Yes
+Yes,Gamma,Head Of Mitsugoshi,Red,Attacker,No,No,Yes
+Yes,Gamma,Be My Guest!,Green,Tank,Yes,No,No
+No,Gamma,Sunset Tease,Blue,Support,Yes,No,No
+No,Gamma,Demonic Third,Yellow,Attacker,No,Yes,No
+No,Gamma,Dashing President,Blue,Tank,Yes,No,No
+Yes,Delta,Fourth Member,Green,Attacker,No,Yes,No
+Yes,Delta,Small Predator,Blue,Attacker,No,No,Yes
+Yes,Delta,Waiting For Boss,Green,Tank,No,No,Yes
+Yes,Delta,I Hunted It!,Red,Attacker,No,No,Yes
+Yes,Delta,Way Of The Beast,Green,Attacker,Yes,No,No
+Yes,Delta,Mischievous Witch,Yellow,Attacker,Yes,No,No
+Yes,Delta,I Love Going Out!,Blue,Tank,No,No,Yes
+Yes,Delta,Cheeky Teenager,Blue,Attacker,Yes,No,No
+No,Delta,Blasting Summer,Blue,Attacker,Yes,No,No
+Yes,Delta,Demonic Fourth,Green,Attacker,No,Yes,No
+Yes,Delta,Aggresive Maid,Blue,Attacker,Yes,No,No
+No,Epsilon,Fifth Member,Red,Attacker,No,Yes,No
+Yes,Epsilon,Ideal Me!,Blue,Attacker,No,No,Yes
+Yes,Epsilon,Perform Wisdom,Red,Attacker,No,No,Yes
+Yes,Epsilon,Elegance Now,Red,Support,No,No,Yes
+No,Epsilon,Alluring Chocolatier,Yellow,Support,Yes,No,No
+No,Epsilon,Perfect Angle!,Red,Tank,Yes,No,No
+Yes,Epsilon,Hottest Musician,Green,Support,No,No,Yes
+Yes,Epsilon,Shared Silence,Green,Tank,Yes,No,No
+No,Epsilon,Fifth White Shadow,Red,Tank,No,Yes,No
+Yes,Epsilon,Hearty Windowsill,Yellow,Support,Yes,No,No
+No,Epsilon,Demonic Fifth,Green,Tank,No,Yes,No
+No,Epsilon,Troubled School Girl,Blue,Attacker,Yes,No,No
+Yes,Epsilon,Bun-Haired Temptress,Red,Attacker,Yes,No,No
+No,Epsilon,Starry Sky River,Green,Attacker,Yes,No,No
+Yes,Zeta,Moonlight Shadow,Red,Attacker,No,No,Yes
+Yes,Zeta,Sixth Member,Green,Attacker,No,Yes,No
+Yes,Zeta,Remember Your Duty,Yellow,Attacker,No,No,Yes
+Yes,Zeta,School Rocks!,Blue,Tank,Yes,No,No
+Yes,Zeta,The Spy Life,Yellow,Attacker,No,No,Yes
+No,Zeta,Snowy Rendezvous,Green,Attacker,Yes,No,No
+No,Zeta,Ocean Commotion,Blue,Support,Yes,No,No
+No,Zeta,Master's Special Menu,Blue,Attacker,Yes,No,No
+Yes,Zeta,Demonic Sixth,Green,Attacker,No,Yes,No
+No,Zeta,Anchient Whirlwind,Yellow,Attacker,Yes,No,No
+No,Zeta,Luminous Rendezvous,Blue,Attacker,Yes,No,No
+Yes,Eta,Run: Slime!,Red,Attacker,No,No,Yes
+Yes,Eta,Experiments & Proof,Blue,Attacker,No,No,Yes
+Yes,Eta,Seventh Member,Yellow,Attacker,No,Yes,No
+Yes,Eta,Experimenting Now,Yellow,Tank,No,No,Yes
+Yes,Eta,Lazy Vampire,Yellow,Support,Yes,No,No
+Yes,Eta,Laid-Back Rebel,Blue,Support,Yes,No,No
+No,Eta,Researcher On Break,Red,Attacker,Yes,No,No
+No,Eta,Cozy Holiday Sage,Yellow,Attacker,Yes,No,No
+Yes,Eta,Demonic Seventh,Blue,Tank,No,Yes,No
+No,Eta,Occasional Blush,Red,Support,Yes,No,No
+Yes,Nu,All In The Shadows,Yellow,Attacker,No,No,Yes
+Yes,Nu,Master Of Disguise,Blue,Attacker,No,No,Yes
+Yes,Nu,Elegantly Discreetly,Blue,Support,No,No,Yes
+Yes,Claire Kagenou,My Innocent Brother,Red,Tank,No,No,Yes
+Yes,Claire Kagenou,Big Sister,Yellow,Support,No,No,Yes
+Yes,Claire Kagenou,Sibling Time,Yellow,Attacker,No,No,Yes
+Yes,Claire Kagenou,Sister In Summber,Blue,Attacker,Yes,No,No
+No,Claire Kagenou,The Power In My Left,Red,Attacker,No,Yes,No
+Yes,Claire Kagenou,Dancing Sword,Blue,Attacker,No,No,Yes
+No,Claire Kagenou,Indomitable Will,Yellow,Attacker,Yes,No,No
+Yes,Claire Kagenou,Demonic Host,Red,Support,No,Yes,No
+Yes,Alexia Midgar,Idolized Swordplay,Green,Attacker,No,No,Yes
+Yes,Alexia Midgar,Royal Escort,Yellow,attacker,No,No,Yes
+No,Alexia Midgar,Santa's Little Tease,Blue,Attacker,Yes,No,No
+Yes,Alexia Midgar,Queen Of Luck,Yellow,Support,Yes,No,No
+No,Alexia Midgar,Elegant Curves,Blue,Attacker,Yes,No,No
+No,Alexia Midgar,Imperfect Swordplay,Blue,Tank,No,Yes,No
+No,Alexia Midgar,Royal Fan Service,Red,Attacker,Yes,No,No
+Yes,Alexia Midgar,Demonic Second Princess,Blue,Attacker,No,Yes,No
+No,Alexia Midgar,Ageless Bloodline,Yellow,Attacker,Yes,No,No
+Yes,Iris Midgar,Innate Sword,Red,Attacker,No,No,Yes
+Yes,Iris Midgar,Crimson Spirit,Yellow,Tank,No,No,Yes
+Yes,Iris Midgar,Incognito Date,Blue,Tank,No,No,Yes
+Yes,Iris Midgar,Bashful Santa,Red,Attacker,Yes,No,No
+Yes,Rose Oriana,Rose's Retaliation,Yellow,Tank,No,No,Yes
+Yes,Rose Oriana,Hidden Yearning,Green,Attacker,No,No,Yes
+Yes,Rose Oriana,Driven To Excellence,Red,Tank,No,No,Yes
+Yes,Rose Oriana,Moonlit Path,Yellow,Attacker,No,Yes,No
+Yes,Rose Oriana,Echoing Radiance,Red,Support,Yes,No,No
+Yes,Rose Oriana,Beauty In Bloom,Green,Attacker,Yes,No,No
+No,Rose Oriana,Illuminating Blade,Yellow,Attacker,Yes,No,No
+Yes,Sherry Barnett,Young Resercher,Green,Support,No,No,Yes
+Yes,Sherry Barnett,Endless Curiosity,Blue,Attacker,No,No,Yes
+Yes,Sherry Barnett,Subtle Romance,Yellow,Support,No,No,Yes
+Yes,Sherry Barnett,Happy Holiday,Blue,Support,Yes,No,No
+Yes,Aurora,Calamity Witch,Red,Attacker,No,No,Yes
+Yes,Aurora,Fighting Words,Green,Attacker,No,No,Yes
+No,Aurora,Swaying Moonlight,Red,Attacker,No,Yes,No
+No,Aurora,Summer Night Bloom,Green,Tank,Yes,No,No
+Yes,Beatrix,Elf Swordmaster,Blue,Attacker,No,No,Yes
+Yes,Beatrix,Glimmering Blade,Red,Attacker,No,No,Yes
+Yes,Beatrix,Holiday Frolic,Red,Tank,Yes,No,No
+Yes,Annerose Nichtsehen,Wandering Swordswoman,Red,Attacker,No,No,Yes
+Yes,Annerose Nichtsehen,Dedicated Sword,Yellow,Tank,No,No,Yes
+Yes,Lambda,Ruthless Instructor,Red,Support,No,No,Yes
+No,Lambda,Bitter Patissier,Yellow,Support,Yes,No,No
+Yes,Victoria,Merciless Blade,Yellow,Attacker,No,No,Yes
+No,Victoria,Shadow Walker,Blue,Attacker,No,No,Yes
+Yes,Victoria,Graceful Beginnings,Green,Support,Yes,No,No
+Yes,Victoria,Bashful Summber Madness,Red,Tank,Yes,No,No
+Yes,Elisabeth,Vapire Progenitor,Red,Support,No,No,Yes
+No,Elisabeth,Scarlet Blood Queen,Green,Attacker,No,Yes,No
+Yes,Elizabeth,Lady Of Elegy,Green,Attacker,Yes,No,No
+Yes,Yukime, Snow White Spirit Fox,Blue,Attacker,No,No,Yes
+Yes,Yukime,Flower In The Rough,Green,Support,No,No,Yes
+No,Yukime,Golden Nine Tails,Red,Attacker,No,Yes,No
+No,Yukime,Demonic Spirit Fox,Blue,Tank,No,Yes,No
+No,Yukime,Dazzling Fox Girl,Green,Tank,Yes,No,No
+No,Olivier,Genesis Paladin,Red,Tank,No,Yes,No
+No,Olivier,Demonic Paladin,Red,Attacker,No,Yes,No
+Yes,Epsilon & Beta,Rivals In Sync,Blue,Attacker,No,Yes,No
+Yes,Shadow & Aurora,Reign Of Violet Light,Red,Attacker,No,Yes,No
+Yes,Zeta & Delta,Twin Of Fury,Green,Attacker,No,Yes,No
+Yes,Shadow & Alpha,Founding Duo,Yellow,Attacker,No,Yes,No
+Yes,Momosuzu Nene,Supernenechi Solo Live!,Blue,Support,Yes,No,No
+No,Takane Lui,Hawkeye Grand Stage,Green,Attacker,Yes,No,No
+No,Sunraku,Trash-Game Hunter,Green,Attacker,Yes,No,No
+No,OiKatsu,Game Master,Green,Tank,Yes,No,No
+No,Arthur Pencilgon,Giant Killer,Green,Support,Yes,No,No
+No,Shinra Kusakabe,The Fire That Will Protect Mankind,Red,Attacker,Yes,No,No
+No,Tamaki Kotatsu,Nekomata Of Company 8,Red,Tank,Yes,No,No
+No,Shinmon Benimaru,Asakusa's King Of Destruction,Red,Attacker,Yes,No,No
+Yes,La+ Darkness,Absolute Darkness Stage,Green,Attacker,Yes,No,No
+No,Emilia,Ice Spiritual Arts User,Blue,Support,Yes,No,No
+No,Rem,All-Round Demon Maid,Blue,Attacker,Yes,No,No
+No,Yukihana Lamy,Flower In Blue Snow,Blue,Attacker,Yes,No,No
+No,Nakiri Ayame,Bewitching Demon God,Red,Attacker,Yes,No,No
+No,Hatsune Miku,HIGHEST SONG,Green,Support,Yes,No,No
